@@ -2,6 +2,14 @@
 
 Raphaël Glucksmann - la droite sous couverture est un skin de personnage pour GTA VI (version 1.0.2.1) sous Tequila Native. Il remplace Jason : tête, cheveux et tenue. Le personnage s'appelle Sucralose.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=XJ1zsJM4lAE">
+    <img src="https://img.youtube.com/vi/XJ1zsJM4lAE/maxresdefault.jpg" alt="Raphaël Glucksmann — Film officiel du mod GTA VI" width="800" />
+  </a>
+  <br />
+  <em>▶ <a href="https://www.youtube.com/watch?v=XJ1zsJM4lAE">Regarder le film officiel sur YouTube (16:9)</a> · <a href="https://youtube.com/shorts/pBqDpaGUtWY">Version courte verticale (Short 9:16)</a> · <a href="https://github.com/t12lve/gluckose/releases/latest">Télécharger la v1.1.0</a></em>
+</p>
+
 ## Aperçu
 
 <p align="center">
