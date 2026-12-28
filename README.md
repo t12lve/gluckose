@@ -2,17 +2,33 @@
 
 Gluckose est un skin de personnage pour GTA VI (version 1.0.2.1) sous Tequila Native. Il remplace Jason : tête, cheveux et tenue. Le personnage s'appelle Sucralose.
 
+## Aperçu
+
+<p align="center">
+  <img src="screenshots/sucralose_01_gauche.jpg" alt="Raphaël Glucksmann — La gauche… sans les contraintes." width="160" />
+  <img src="screenshots/sucralose_02_zero_sucre.jpg" alt="Zéro sucre, zéro goût — comme lui" width="160" />
+  <img src="screenshots/sucralose_03_a_la_place.jpg" alt="À la place de Jason — personne n'a rien remarqué" width="160" />
+  <img src="screenshots/sucralose_04_ecoute_active.jpg" alt="Écoute active — regard dans le vide" width="160" />
+  <img src="screenshots/sucralose_05_blender_gtavi.jpg" alt="Mod 3D Blender → GTA VI — jouable en temps réel à la place de Jason" width="160" />
+</p>
+<p align="center">
+  <img src="screenshots/sucralose_06_53_os.jpg" alt="53 os, peau 4K, charisme 0" width="160" />
+  <img src="screenshots/sucralose_07_faux.jpg" alt="Blender : faux — GTA VI : faux aussi" width="160" />
+  <img src="screenshots/sucralose_08_austerite.jpg" alt="Austérité — piscine d'hôtel" width="160" />
+  <img src="screenshots/sucralose_09_actionnaires.jpg" alt="Actionnaires préférentiels" width="160" />
+  <img src="screenshots/sucralose_10_lutte.jpg" alt="La lutte continue — terrasse sud, 17 h 18" width="160" />
+</p>
+
+Captures verticales extraites de la vidéo promotionnelle (Director's Cut, 60 s) tournée en jeu sous GTA VI 1.0.2.1 et Tequila Native, avec la tête, les cheveux et la tenue finaux.
+
 ## Contenu du dépôt
 
 - `Sucralose-Setup-v1.1.0.exe` : installeur Windows tout-en-un (Tequila, VISE et le mod).
 - `gluckose-skin-gta6.zip` : pack prêt à télécharger (installeur, modèle 3D, script de tenue, aide et licences).
-- `screenshots/` : captures d'écran du skin en jeu.
+- `screenshots/` : captures d'écran verticales de la vidéo promotionnelle.
+- `licenses/` : textes des licences des composants tiers.
 - `README.md` : ce fichier.
 - `CREDITS.md` : crédits, licences et outils de fabrication.
-
-![Sucralose en jeu](screenshots/sucralose_jeu_portraits.png)
-
-![Sucralose en costume](screenshots/sucralose_promo_costume_01.png)
 
 ## Prérequis
 
