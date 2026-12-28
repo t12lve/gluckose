@@ -18,6 +18,7 @@ Gluckose est un skin de personnage pour GTA VI (version 1.0.2.1) sous Tequila Na
 
 - GTA VI version 1.0.2.1 installé.
 - Windows x64.
+- Runtime Microsoft Visual C++ 2015-2022 x64 (nécessaire à Tequila ; généralement déjà installé).
 - Environ 7,4 Go d'espace libre sur le disque de Tequila.
 - L'installeur fournit et installe les éléments nécessaires : Tequila 0.8.1 (moteur Native), VISE 1.2.0, le chargeur d'archives et le script de tenue. Il ne remplace jamais une installation Tequila ou VISE déjà présente.
 
@@ -82,7 +83,7 @@ Désinstallez Sucralose. Installez ensuite une version de Sucralose prévue pour
 
 ## Crédits
 
-- Tequila 0.8.1 : recompdev, Xmarc et les contributeurs (GPL-3.0-or-later). Source : https://github.com/recompdev/tequila
+- Tequila 0.8.1 : recompdev, Xmarc et les contributeurs (GPL-3.0-or-later). Source : https://github.com/recompdev/tequila/tree/v0.8.1
 - VISE 1.2.0 : letilav0 (MIT). Source : https://github.com/letilav0/VISE
 - ViceHook : Ethan Aldrich (MIT).
 - Chargeur d'archives `vicerpf_mods.dll` : vicerpf par Ethan Aldrich, version modifiée par VicePeds / FrosttysBots (MIT).

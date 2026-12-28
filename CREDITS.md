@@ -9,7 +9,7 @@ Après installation, les textes des licences des composants distribués sont dan
 ### Tequila 0.8.1
 
 - Auteurs : recompdev, Xmarc et les contributeurs.
-- Licence : GPL-3.0-or-later. Source : https://github.com/recompdev/tequila
+- Licence : GPL-3.0-or-later. Source : https://github.com/recompdev/tequila/tree/v0.8.1
 - Rôle : launcher et moteur Native. Fichiers officiels de la version `tequila-win64.zip`.
 - Texte de licence : `LICENCE-Tequila.txt` ; attributions amont : `ATTRIBUTION-Tequila.md`.
 
