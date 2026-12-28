@@ -1,0 +1,51 @@
+name: Publish to GTA 6 Mods
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag to publish (leave empty for latest release)"
+        required: false
+        default: ""
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    if: github.repository == 't12lve/gluckose' && (github.event_name == 'workflow_dispatch' || !github.event.release.prerelease)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check gta6mods.site configuration (.gta6mods/mod.yml)
+        id: check
+        run: |
+          if [ -f ".gta6mods/mod.yml" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo ".gta6mods/mod.yml not present yet (create it from .gta6mods/mod.yml.example with the numeric Mod ID after first upload on gta6mods.site); skipping."
+          fi
+
+      - name: Download release ZIP archive
+        if: steps.check.outputs.configured == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.release_tag }}
+        run: |
+          TAG="$RELEASE_TAG"
+          if [ -z "$TAG" ]; then
+            TAG=$(gh release view --json tagName --jq '.tagName')
+          fi
+          mkdir -p dist
+          gh release download "$TAG" -p "gluckose-skin-gta6.zip" -D dist
+
+      - name: Publish to gta6mods.site via OIDC
+        if: steps.check.outputs.configured == 'true'
+        uses: gta6mods-site/publish@v1
+        with:
+          file: dist/gluckose-skin-gta6.zip

@@ -1,0 +1,19 @@
+# Rename this file to .gta6mods/mod.yml once the initial upload on https://gta6mods.site
+# succeeds and replace <MOD_ID> with the numeric ID from https://gta6mods.site/mod/<MOD_ID>,
+# then link t12lve/gluckose under Edit -> Publish from GitHub on gta6mods.site.
+mod: <MOD_ID>
+name: "Raphaël Glucksmann — Custom 3D Character Skin (Replaces Jason · GTA VI)"
+category: "Player Models"
+game-version: "1.0.2.1"
+vise: true
+tags:
+  - gta6
+  - skin
+  - ped
+  - jason
+  - character
+  - tequila
+  - vise
+  - parody
+  - custom 3d
+  - blender

@@ -1,0 +1,65 @@
+name: Publish to LibertyCity.net
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Release tag to publish (leave empty for latest release)"
+        required: false
+        default: ""
+      force:
+        description: "Force replace archive even if LibertyCity already has this version"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.repository == 't12lve/gluckose' && (github.event_name == 'workflow_dispatch' || !github.event.release.prerelease)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update LibertyCity.net listing (#251835)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIBERTYCITY_AGENT_KEY: ${{ secrets.LIBERTYCITY_AGENT_KEY }}
+          RELEASE_TAG: ${{ github.event_name == 'release' && github.event.release.tag_name || inputs.release_tag }}
+          FORCE_REPLACE: ${{ github.event_name == 'workflow_dispatch' && inputs.force || false }}
+        run: |
+          if [ -z "$LIBERTYCITY_AGENT_KEY" ]; then
+            echo "LIBERTYCITY_AGENT_KEY secret not set on t12lve/gluckose; skipping."
+            exit 0
+          fi
+
+          TAG="$RELEASE_TAG"
+          if [ -z "$TAG" ]; then
+            TAG=$(gh release view --json tagName --jq '.tagName')
+          fi
+          if [ -z "$TAG" ]; then
+            echo "::error::Could not resolve a GitHub release tag."
+            exit 1
+          fi
+
+          ASSET_URL=$(gh release view "$TAG" --json assets \
+            --jq '.assets[] | select(.name == "gluckose-skin-gta6.zip" or (.name | endswith(".zip"))) | .url' | head -n 1)
+          if [ -z "$ASSET_URL" ]; then
+            echo "::error::No .zip asset found on release $TAG"
+            exit 1
+          fi
+
+          EXTRA_ARGS=""
+          if [ "$FORCE_REPLACE" = "true" ]; then
+            EXTRA_ARGS="--force"
+          fi
+
+          python3 tools/publish_libertycity.py \
+            --file-id 251835 \
+            --version "$TAG" \
+            --asset-url "$ASSET_URL" \
+            $EXTRA_ARGS
