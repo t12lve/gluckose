@@ -1,6 +1,6 @@
-# Gluckose — skin Sucralose pour GTA VI
+# Raphaël Glucksmann - la droite sous couverture — skin Sucralose pour GTA VI
 
-Gluckose est un skin de personnage pour GTA VI (version 1.0.2.1) sous Tequila Native. Il remplace Jason : tête, cheveux et tenue. Le personnage s'appelle Sucralose.
+Raphaël Glucksmann - la droite sous couverture est un skin de personnage pour GTA VI (version 1.0.2.1) sous Tequila Native. Il remplace Jason : tête, cheveux et tenue. Le personnage s'appelle Sucralose.
 
 ## Aperçu
 
